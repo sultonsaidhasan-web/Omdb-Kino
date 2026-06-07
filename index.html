@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omdb Kino</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">🎬 MovieVerse</div>
+
+        <div class="search-box">
+            <input class="search-input" placeholder="Search movie...">
+            <button class="search-btn">Search</button>
+        </div>
+
+        <button class="theme-btn">🌙</button>
+    </header>
+
+    <section class="hero">
+        <h1>Unlimited Movies</h1>
+        <p>Search & explore millions of movies instantly</p>
+    </section>
+
+    <main>
+        <div class="movies"></div>
+    </main>
+
+    <div class="modal">
+        <div class="modal-content">
+
+            <span class="close">&times;</span>
+
+            <img class="modal-img">
+
+            <div class="modal-info">
+                <h2 class="modal-title"></h2>
+                <p class="modal-year"></p>
+                <p class="modal-genre"></p>
+                <p class="modal-actors"></p>
+                <p class="modal-plot"></p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
